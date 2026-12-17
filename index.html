@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Super Mario Online Game</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+  <main class="game-shell">
+    <header class="topbar">
+      <h1>🍄 Super Mario Adventure</h1>
+      <div class="stats">
+        <span>Score: <b id="score">0</b></span>
+        <span>Coins: <b id="coins">0</b></span>
+        <span>Lives: <b id="lives">3</b></span>
+        <span>Level: <b id="level">1</b></span>
+      </div>
+    </header>
+
+    <section class="game-frame">
+      <canvas id="gameCanvas" width="960" height="540" aria-label="Platform game"></canvas>
+
+      <div class="screen" id="welcomeScreen">
+        <div class="panel">
+          <div class="logo">🍄</div>
+          <h2>Super Mario Adventure</h2>
+          <p>Collect coins, avoid enemies, and reach the flag!</p>
+          <button id="startBtn">Start Game</button>
+          <p class="hint">Keyboard: ← → to move · Space / ↑ to jump</p>
+        </div>
+      </div>
+
+      <div class="screen hidden" id="endScreen">
+        <div class="panel">
+          <div class="logo" id="endIcon">🏁</div>
+          <h2 id="endTitle">Game Over</h2>
+          <p id="endMessage">Try again!</p>
+          <button id="restartBtn">Play Again</button>
+        </div>
+      </div>
+
+      <div class="sound-control">
+        <button id="soundBtn" aria-label="Toggle sound">🔊 Sound On</button>
+      </div>
+    </section>
+
+    <div class="mobile-controls">
+      <button id="leftBtn" aria-label="Move left">◀</button>
+      <button id="jumpBtn" aria-label="Jump">⬆ Jump</button>
+      <button id="rightBtn" aria-label="Move right">▶</button>
+    </div>
+    <p class="footer-note">Tip: collect the gold coins and reach the green flag to finish the level.</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
